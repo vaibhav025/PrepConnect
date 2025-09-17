@@ -26,7 +26,7 @@ Built with passion by:
 - [Bhavya080507](https://github.com/Bhavya080507)  
 - [Aryan-6906](https://github.com/Aryan-6906)  
 - [vaibhav025](https://github.com/vaibhav025)
-- [Rohan-debugger](https://github.com/Rohan-debugger)
+- [RohanGarg1818](https://github.com/RohanGarg1818)
 
 ---
 
