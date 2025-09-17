@@ -2,7 +2,7 @@
 
 **Empowering Students with Disaster Preparedness** 🚨📘  
 
-PrepConnect is a website designed **specifically for students**, created during the **Smart India Hackathon** by the joint efforts of [@Bhavya080507](https://github.com/Bhavya080507), [@Aryan-6906](https://github.com/Aryan-6906), [@vaibhav025](https://github.com/vaibhav025),  [@Rohan-debugger](https://github.com/Rohan-debugger).  
+PrepConnect is a website designed **specifically for students**, created during the **Smart India Hackathon** by the joint efforts of [@Bhavya080507](https://github.com/Bhavya080507), [@Aryan-6906](https://github.com/Aryan-6906), [@vaibhav025](https://github.com/vaibhav025),  [@RohanGarg1818](https://github.com/RohanGarg1818).  
 
 Our mission is simple: **make disaster management education interactive, engaging, and accessible to students everywhere.**  
 
